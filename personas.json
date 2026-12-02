@@ -214,5 +214,23 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+    },
+  {
+    "id": "awa",
+    "platform": "android",
+    "profile": "Trader in Ouagadougou, 27, small Android phone, reads French, uses WhatsApp all day.",
+    "goal": "Check that the change works on her phone and in Chrome.",
+    "locale": "fr-FR",
+    "geo": [12.3714, -1.5197],
+    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.15, "theme": "light"}
+  },
+  {
+    "id": "moussa",
+    "platform": "web",
+    "profile": "Office worker in Ouagadougou, 38, uses a wide screen browser at work.",
+    "goal": "Check that the change works on a wide screen (desktop layout).",
+    "locale": "fr-FR",
+    "geo": [12.3714, -1.5197],
+    "device": {"name": "Wide screen 1138 px, Chrome (Chromium)", "emulate": "Galaxy Tab S4 landscape", "theme": "light"}
   }
 ]
